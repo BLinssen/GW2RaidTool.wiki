@@ -23,7 +23,7 @@ Upon clicking 'Upload Logs' only the selected logs will be uploaded. The logs wi
 Must have GW2Raidar account and provided username and password in the Settings tab.
 Must have selected the ArcDps combat logs folder in the Settings tab.
 
-![Logs preview](https://i.imgur.com/gIkcJTe.png)
+![Logs preview](https://i.imgur.com/BSGU6f6.png)
 
 ## Tab 3: RaidMode
 The RaidMode tab will automatically upload your logs as you raid. It will show you the logs that have been created while RaidMode is turned on and the time of logging. The logs get uploaded to GW2Raidar when they are found. You can choose an interval at which you want the GW2RaidTool to check your ArcDps combatlogs folder for new logs.
@@ -38,6 +38,6 @@ Must have selected the ArcDps combat logs folder in the Settings tab.
 In the Settings tab you can choose all the settings you would like. They get saved to a text file in your #Appdata# folder. Settings that you can save are for example the path to the Guild Wars 2 Installation folder, ArcDps Combatlog folder, GW2Raidar Username and Password and which type of file you'd like the GW2RaidTool to search for (.Zip or .Evtc).
 If you are not sure which file type you have use them both. .Zip is the compressed ArcDps Log (recommended) and .Evtc is the uncompressed file, this one will take longer to upload to the internet.
 
-![Settings preview](https://i.imgur.com/BSGU6f6.png)
+![Settings preview](https://i.imgur.com/gIkcJTe.png)
 
 
